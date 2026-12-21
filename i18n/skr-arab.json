@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"mwversioninfo-desc": "MediaWiki ورژن معلومات سنبھالو",
+	"apihelp-mwversioninfo-summary": "MediaWiki شاخاں بارے ورژن ڄاݨکاری گھندی ہے",
+	"apihelp-mwversioninfo-param-version": "MediaWiki ورژن",
+	"apihelp-mwversioninfo-example": "MediaWiki 1.27 بارے ڄاݨکاری گھندی ہے"
+}
